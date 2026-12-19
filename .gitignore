@@ -1,0 +1,3 @@
+# Logs gerados pelos ataques (evidências ficam em /images)
+resultados_*.log
+*.log
